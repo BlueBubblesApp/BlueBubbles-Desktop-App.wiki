@@ -1,4 +1,4 @@
-# BlueBubbles Server
+# BlueBubbles Desktop App
 
 For those of you that do not know; BlueBubbles is an open-source and cross-platform ecosystem of apps aimed to bring iMessage to all of your devices. That includes Android, Windows, Linux, etc. As such, this app allows you to send iMessages from your desktop OS, whether it be Windows, Linux, or similar.
 
